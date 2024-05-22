@@ -1,4 +1,4 @@
-# Sorting Algorithm
+# Definition
 A sorting algorithm is used to arrange elements in an array or list in a specific order. Most commonly, the order is either ascending or descending, although the ascending order is the more common one.
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/922d884d-8dc8-4752-ba31-5bbd997c150e)
