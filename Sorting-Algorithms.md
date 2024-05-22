@@ -5,7 +5,7 @@ A sorting algorithm is used to arrange elements in an array or list in a specifi
 
 Above is an example of sorting in ascending order. There are various algorithms we can use to achieve this final results. Here is some basic sorting algorithms that beginning programmers can try.
 
-## Basic sorting Algorithms
+# Basic sorting Algorithms
 
 > [[Bubble Sort]]: Compare an element with the element next to it, then switch the positions of those two elements according to the desired order. Iterate through the array or list repeatedly until it is sorted.
 
