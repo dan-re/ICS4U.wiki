@@ -9,7 +9,7 @@ Above is an example of sorting in ascending order. There are various algorithms 
 
 > [[Bubble Sort]]: Compare an element with the element next to it, then switch the positions of those two elements according to the desired order. Iterate through the array or list repeatedly until it is sorted.
 
-> [[Selection Sort]]: Repeatedly find the lowest/highest elements (according to the desired order) and put them at the beginning of the array or list, until it is sorted.
+> [[Selection Sort]]: Repeatedly find the lowest/highest elements (according to the desired order) and put them at the beginning of the array or list, until the array/list is sorted.
 
 > [[Insertion Sort]]: 
 
