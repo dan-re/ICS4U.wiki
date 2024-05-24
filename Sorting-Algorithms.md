@@ -21,3 +21,4 @@ The efficiency of a sorting algorithm is determined by the time complexity and s
 * Big-O Notation (O): the maximum amount of time an algorithm takes to sort an array
 * Omega Notation (Ω): the minimum amount of time an algorithm takes
 * Theta Notation (Θ): the average amount of time an algorithm takes
+2. Space complexity: the total amount of memory used by the algorithm for a complete execution.
