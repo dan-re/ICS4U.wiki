@@ -9,9 +9,9 @@ Above is an example of sorting in ascending order. There are various algorithms 
 
 > [[Bubble Sort]]: Compare an element with the element next to it, then switch the positions of those two elements according to the desired order. Iterate through the array or list repeatedly until it is sorted.
 
-> [[Selection Sort]]: Repeatedly find the lowest/highest elements (according to the desired order) and put them at the beginning of the array or list, until the array/list is sorted.
+> [[Selection Sort]]: Repeatedly find the lowest/highest elements (according to the desired order) and put them at the beginning of the array or list, until it is sorted.
 
-> [[Insertion Sort]]: 
+> [[Insertion Sort]]: Divide an array or list into two parts, one is sorted and the other is unsorted. Iterate through the unsorted side and transfer every element in this side to the sorted side, with smaller value to the left and larger number to the right of the sorted part (if using ascending order). 
 
-> [[Merge Sort]]
+> [[Merge Sort]]: Repeatedly divide an array or list into smaller subarrays or sublists, then sort these subarrays/sublists when merging them together to obtain the sorted array/list.
 
