@@ -13,5 +13,5 @@ Above is an example of sorting in ascending order. There are various algorithms 
 
 > [[Insertion Sort]]: Divide an array or list into two parts, one is sorted and the other is unsorted. Iterate through the unsorted side and transfer every element in this side to the sorted side, with smaller value to the left and larger number to the right of the sorted part (if using ascending order). 
 
-> [[Merge Sort]]: Repeatedly divide an array or list into smaller subarrays or sublists, then sort these subarrays/sublists when merging them together to obtain the sorted array/list.
+> [[Merge Sort]]: Repeatedly divide an array or list into smaller subarrays or sublists, then sort these subarrays/sublists, then merging them back together to obtain the sorted product.
 
