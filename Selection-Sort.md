@@ -6,7 +6,7 @@ Selection sort is a sorting algorithm that repeatedly selects the smallest eleme
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/6074300c-76aa-4b5a-b39f-9eedd61e4e0f)
 
-2. Iterate through the array. If any value is smaller than the set minimum, assign that value as minimum instead. 
+2. Iterate through the array. If any value is smaller than the set minimum, assign that value as the new "minimum". 
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/02cb99b8-4f88-4232-bf79-face49b1416d)
 
