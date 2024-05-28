@@ -10,4 +10,20 @@ Selection sort is a sorting algorithm that repeatedly selects the smallest eleme
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/02cb99b8-4f88-4232-bf79-face49b1416d)
 
-Find the lowest element in an array or list and switch its position with the element with the lowest index. Then, increase the base index by one. Find the lowest element between the element in that index and the last element, and switch its position with the new index. Repeat until it is sorted.
+3. After each iteration, the "minimum" value is placed at the beginning of the unsorted list.
+
+![image](https://github.com/dan-re/ICS4U/assets/138655138/6f3dde08-2fd7-40a3-bdc6-5c4b9ca12f96)
+
+4. For each iteration, indexing starts from the first unsorted element. Repeat steps 1-3 until the array is completely sorted.
+
+![image](https://github.com/dan-re/ICS4U/assets/138655138/8679a7d0-ef1a-4db0-9ab0-28b5fa834ee1)
+
+![image](https://github.com/dan-re/ICS4U/assets/138655138/1aa530e1-0b03-41e1-94a3-274659a8afb6)
+
+![image](https://github.com/dan-re/ICS4U/assets/138655138/d372827e-9430-4cee-a8b2-490b14970852)
+
+![image](https://github.com/dan-re/ICS4U/assets/138655138/87370e4a-99b3-43f0-8b6e-15cf75a70379)
+
+
+
+
