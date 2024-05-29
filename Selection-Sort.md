@@ -30,6 +30,8 @@ Selection sort is a sorting algorithm that repeatedly selects the smallest eleme
 
 // Selection sort in Java
 
+import java.util.Arrays;
+
 public class SelectionSort {
 
   private static void swap(int[] arr, int i, int j) {
@@ -59,8 +61,7 @@ public class SelectionSort {
   public static void main(String args[]) {
 
     int[] data = { 20, 12, 10, 15, 2 };
-    SelectionSort ss = new SelectionSort();
-    ss.selectionSort(data);
+    data = selectionSort(data);
     System.out.println("Sorted Array in Ascending Order: ");
     System.out.println(Arrays.toString(data));
 
@@ -77,7 +78,7 @@ This is because of the nested loop in the code. The computer needs to compare an
 
 This occurs when the array is already sorted
 
-* Average case complexity O(n2)
+* Average case complexity Θ(n2)
 
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
