@@ -1,10 +1,11 @@
 # Bubble Sort
 
 ## Definition
-Selection sort is a sorting algorithm that repeatedly selects the smallest element from an unsorted list and place that element at the beginning of the list until the array is completely sorted.
+Bubble sort is a sorting algorithm that repeatedly compares two adjacent values and swap them until they are in the intended order.
 
 ## How it works
-1. Set the first element as "minimum".
+Suppose we are trying to sort the array in ascending order
+1. Compares the first element with the second element. If the first element is larger than the second, swap them. If not, they stay the same
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/6074300c-76aa-4b5a-b39f-9eedd61e4e0f)
 
