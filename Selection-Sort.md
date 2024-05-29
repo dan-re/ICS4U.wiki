@@ -1,7 +1,9 @@
-# Definition
+# Selection Sort
+
+## Definition
 Selection sort is a sorting algorithm that repeatedly selects the smallest element from an unsorted list and place that element at the beginning of the list until the array is completely sorted.
 
-# How it works
+## How it works
 1. Set the first element as "minimum".
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/6074300c-76aa-4b5a-b39f-9eedd61e4e0f)
@@ -24,7 +26,7 @@ Selection sort is a sorting algorithm that repeatedly selects the smallest eleme
 
 ![image](https://github.com/dan-re/ICS4U/assets/138655138/87370e4a-99b3-43f0-8b6e-15cf75a70379)
 
-# Selection Sort Code in Java
+## Selection Sort Code in Java
 
 // Selection sort in Java
 
@@ -66,7 +68,7 @@ public class SelectionSort {
 
 }
 
-# Time Complexity of Selection Sort
+## Time Complexity of Selection Sort
 * Worst case complexity: O(n2)
 
 This is because of the nested loop in the code. The computer needs to compare an element with each element in the array, and then compare the next element with each element in the array, and then repeat. The worst case occur when the array is in descending order but you want to sort it in ascending order.
@@ -79,5 +81,5 @@ This occurs when the array is already sorted
 
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
-# Space complexity of Selection Sort
+## Space complexity of Selection Sort
 O(1) because only the variable "temp" is used.
