@@ -76,7 +76,7 @@ public class BubbleSort {
 
 This is because of the nested loop in the code. The computer needs to compare an element with each element in the array, and then compare the next element with each element in the array, and then repeat. The worst case occur when the array is in descending order but you want to sort it in ascending order.
 
-* Best case complexity: O(n2)
+* Best case complexity: Ω(n2)
 
 This occurs when the array is already sorted
 
