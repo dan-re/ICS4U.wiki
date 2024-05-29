@@ -80,7 +80,7 @@ This is because of the nested loop in the code. The computer needs to compare an
 
 This occurs when the array is already sorted
 
-* Average case complexity O(n2)
+* Average case complexity Θ(n2)
 
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
