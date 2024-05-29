@@ -31,12 +31,15 @@ Selection sort is a sorting algorithm that repeatedly selects the smallest eleme
 public class SelectionSort {
 
   private static void swap(int[] arr, int i, int j) {
+
     int temp = arr[i];
     arr[i] = arr[j];
     arr[j] = temp;
+
   }
 
   public static int[] selectionSort(int[] arr) {
+
     for (int i = 0; i < arr.length; i++) {
       int smallestNumber = i;
       for (int j = i + 1; j < arr.length; j++) {
@@ -47,16 +50,34 @@ public class SelectionSort {
       swap(arr, i, smallestNumber);
     }
     return arr;
+
   }
 
   // driver code
   public static void main(String args[]) {
+
     int[] data = { 20, 12, 10, 15, 2 };
     SelectionSort ss = new SelectionSort();
     ss.selectionSort(data);
     System.out.println("Sorted Array in Ascending Order: ");
     System.out.println(Arrays.toString(data));
+
   }
+
 }
 
+# Time Complexity of Selection Sort
+* Worst case complexity: O(n2)
 
+This is because of the nested loop in the code. The computer needs to compare an element with each element in the array, and then compare the next element with each element in the array, and then repeat. The worst case occur when the array is in descending order but you want to sort it in ascending order.
+
+* Best case complexity: O(n2)
+
+This occurs when the array is already sorted
+
+* Average case complexity O(n2)
+
+Occurs when all elements are in jumbled order (neither ascending nor descending)
+
+# Space complexity of Selection Sort
+O(1) because only the variable "temp" is used.
