@@ -3,7 +3,7 @@
 ## Definition
 Bubble sort is a sorting algorithm that repeatedly compares two adjacent values and swap them until they are in the intended order.
 
-## Bubble Sorting Steps (using ascending order
+## Bubble Sorting Steps (using ascending order)
 
 1. Take two elements at the beginning of an array and compare them. If the first element is larger than the second, swap them.
 2. Take the second element and compare it to the third one. If the second one is larger, swap them.
