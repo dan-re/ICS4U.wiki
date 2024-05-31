@@ -96,4 +96,4 @@ Occurs when the array is already sorted
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
 ## Space complexity of Merge Sort
-O(n) because only the temporary arrays used during merging.
+O(n) because of the temporary arrays used during merging.
