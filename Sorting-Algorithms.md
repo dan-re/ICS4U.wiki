@@ -16,7 +16,7 @@ Compare an element with the element next to it, then switch the positions of tho
 Repeatedly find the lowest/highest elements (according to the desired order) and put them at the beginning of the unsorted list until the array is sorted.
 
 ### [[Insertion Sort]]: 
-Divide an array into two parts, one is sorted and the other is unsorted. Iterate through the unsorted side and transfer every element in this side to the sorted side, with smaller value to the left and larger number to the right of the sorted part (if using ascending order). 
+Assume that the first element is already sorted, select the next element in the array. If the next element is smaller than the first, we put it before the first. If it is larger, put it after. Repeat for other unsorted elements until the array is sorted.
 
 ### [[Merge Sort]]: 
 Repeatedly divide an array into smaller subarrays, then sort these subarrays, then merging them back together to obtain a sorted product.
