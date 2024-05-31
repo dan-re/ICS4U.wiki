@@ -82,18 +82,18 @@ public class MergeSort {
 
 }
 
-## Time Complexity of Selection Sort
-* Worst case complexity: O(n2)
+## Time Complexity of Merge Sort
+* Worst case complexity: O(n * log(n))
 
-This is because of the nested loop in the code. The computer needs to compare an element with each element in the array, and then compare the next element with each element in the array, and then repeat. The worst case occur when the array is in descending order but you want to sort it in ascending order.
+Occur when the array is in descending order but you want to sort it in ascending order
 
-* Best case complexity: Ω(n2)
+* Best case complexity: Ω(n * log(n))
 
-This occurs when the array is already sorted
+Occurs when the array is already sorted
 
-* Average case complexity Θ(n2)
+* Average case complexity Θ(n * log(n))
 
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
-## Space complexity of Selection Sort
-O(1) because only the variable "temp" is used.
+## Space complexity of Merge Sort
+O(n) because only the temporary arrays used during merging.
