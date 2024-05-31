@@ -7,16 +7,16 @@ Searching is used for locating a “key” within a collection of data (an array
 Two common types of searching algorithms include linear search and binary search.
 
 ### Linear Search
-* Iterate through an entire array until the desired element is found.
+Iterate through an entire array until the desired element is found.
 
-* Linear Searching Steps
+Linear Searching Steps
 1. Start with the first element in an array and iterate through the entire array. Compare the current element with your desired value called the “key”.
 
 2. If the current element is equal to the key, return the index of that element. Otherwise, move on to the next.
 
 3. If reaching the end of the array and no element matches your key, return that the element is not in the array.
 
-* Linear Search Code in Java
+Linear Search Code in Java
 
 // Linear search in Java 
 
@@ -47,7 +47,7 @@ Public class LinearSearch {
     }
 }
 
-* Time Complexity of Linear Search
+Time Complexity of Linear Search
 > Best Case: O(1)
 
 Occurs when the key is the first element.
@@ -60,6 +60,6 @@ Occurs when the key is the last element.
 
 Occurs when the key is at a random spot in the array.
 
-* Space Complexity of Linear Search
+Space Complexity of Linear Search
 
 O(1) because no variable is used except for the one used to iterate through the array.
