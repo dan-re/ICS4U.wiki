@@ -3,12 +3,12 @@
 ## Definition
 Bubble sort is a sorting algorithm that repeatedly compares two adjacent values and swap them until they are in the intended order.
 
-Selection Sorting Steps
-Find the lowest element in the unsorted array.
+## Bubble Sorting Steps (using ascending order
 
-Place the lowest element at the beginning of the unsorted array.
-
-Repeat until the array is completely sorted.
+1. Take two elements at the beginning of an array and compare them. If the first element is larger than the second, swap them.
+2. Take the second element and compare it to the third one. If the second one is larger, swap them.
+3. Repeat as you iterate through the array.
+4. Iterate through the array again until the array is completely sorted.
 
 ## Bubble Sort Code in Java
 
@@ -62,7 +62,7 @@ public class BubbleSort {
 ## Time Complexity of Selection Sort
 * Worst case complexity: O(n2)
 
-This is because of the nested loop in the code. The computer needs to compare an element with each element in the array, and then compare the next element with each element in the array, and then repeat. The worst case occur when the array is in descending order but you want to sort it in ascending order.
+This is because of the nested loop in the code. The worst case occur when the array is in descending order but you want to sort it in ascending order.
 
 * Best case complexity: Ω(n2)
 
