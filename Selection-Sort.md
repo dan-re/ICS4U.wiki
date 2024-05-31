@@ -44,7 +44,7 @@ public class SelectionSort {
 
   }
 
-  // driver code
+  // Driver code
 
   public static void main(String args[]) {
 
