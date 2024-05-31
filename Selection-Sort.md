@@ -18,6 +18,8 @@ import java.util.Arrays;
 
 public class SelectionSort {
 
+  // Utility method: used to switch the positions of two elements
+
   private static void swap(int[] arr, int i, int j) {
 
     int temp = arr[i];
@@ -26,6 +28,7 @@ public class SelectionSort {
 
   }
 
+  // Method for sorting an array by selection sort
   public static int[] selectionSort(int[] arr) {
 
     for (int i = 0; i < arr.length; i++) {
@@ -42,6 +45,7 @@ public class SelectionSort {
   }
 
   // driver code
+
   public static void main(String args[]) {
 
     int[] data = { 20, 12, 10, 15, 2 };
