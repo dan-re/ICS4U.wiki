@@ -59,12 +59,15 @@ public class InsertionSort {
 
 ## Time Complexity of Selection Sort
 * Worst case complexity: O(n2)
+
 This is because of the nested loop in the code. The worst case occur when the array is in descending order but you want to sort it in ascending order.
 
 * Best case complexity: Ω(n2)
+
 This occurs when the array is already sorted
 
 * Average case complexity Θ(n2)
+
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
 ## Space complexity of Selection Sort
