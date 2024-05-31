@@ -57,7 +57,7 @@ public class InsertionSort {
 
 }
 
-## Time Complexity of Selection Sort
+## Time Complexity of Insertion Sort
 * Worst case complexity: O(n2)
 
 This is because of the nested loop in the code. The worst case occur when the array is in descending order but you want to sort it in ascending order.
@@ -70,5 +70,5 @@ This occurs when the array is already sorted
 
 Occurs when all elements are in jumbled order (neither ascending nor descending)
 
-## Space complexity of Selection Sort
+## Space complexity of Insertion Sort
 O(1) because only the variable "temp" is used.
