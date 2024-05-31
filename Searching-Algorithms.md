@@ -47,4 +47,19 @@ Public class LinearSearch {
     }
 }
 
-## Time Complexity of Linear Search
+* Time Complexity of Linear Search
+> Best Case: O(1)
+
+Occurs when the key is the first element.
+
+> Worst Case: Ω(n)
+
+Occurs when the key is the last element. 
+
+> Average Case: Θ(n)
+
+Occurs when the key is at a random spot in the array.
+
+* Space Complexity of Linear Search
+
+O(1) because no variable is used except for the one used to iterate through the array.
