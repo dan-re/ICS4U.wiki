@@ -6,8 +6,11 @@ Bubble sort is a sorting algorithm that repeatedly compares two adjacent values 
 ## Bubble Sorting Steps (Using Ascending Order)
 
 1. Take two elements at the beginning of an array and compare them. If the first element is larger than the second, swap them.
+
 2. Take the second element and compare it to the third one. If the second one is larger, swap them.
+
 3. Repeat as you iterate through the array.
+
 4. Iterate through the array again until the array is completely sorted.
 
 ## Bubble Sort Code in Java
