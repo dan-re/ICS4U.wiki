@@ -28,7 +28,7 @@ public class BubbleSort {
 
   }
 
-  // Method for sorting the array by using bubble sort
+  // Method for sorting an array by bubble sort
 
   public static int[] bubbleSort(int[] arr) {
 
