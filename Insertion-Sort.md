@@ -50,7 +50,7 @@ public class InsertionSort {
   public static void main(String args[]) {
 
      int[] data = { 20, 12, 10, 15, 2 };
-     data = selectionSort(data);
+     data = insertionSort(data);
      System.out.println("Sorted Array in Ascending Order: ");
      System.out.println(Arrays.toString(data));
   }
