@@ -20,8 +20,6 @@ Two common types of searching algorithms include linear search and binary search
 
 // Linear search in Java 
 
-import java.io.*;
-
 Public class LinearSearch {
 
     public static int search(int arr[], int key)
@@ -36,11 +34,11 @@ Public class LinearSearch {
     // Driver code
     public static void main(String args[])
     {
-        int arr[] = { 2, 3, 4, 10, 40 };
+        int arr[] = {2, 3, 4, 10, 40};
         int key = 10;
 
         // Function call
-        int result = search(arr, arr.length, x);
+        int result = search(arr, key);
         if (result == -1)
             System.out.print(
                 "Element is not present in array.");
@@ -49,3 +47,4 @@ Public class LinearSearch {
     }
 }
 
+## Time Complexity of Linear Search
