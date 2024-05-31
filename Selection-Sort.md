@@ -1,30 +1,14 @@
 # Selection Sort
 
 ## Definition
-Selection sort is a sorting algorithm that repeatedly selects the smallest element from an unsorted list and place that element at the beginning of the list until the array is completely sorted.
+Repeatedly find the lowest/highest elements (according to the desired order) and put them at the beginning of the unsorted list until the array is sorted.
 
-## How it works
-1. Set the first element as "minimum".
+## Selection Sorting Steps
+1. Find the lowest element in the unsorted array.
 
-![image](https://github.com/dan-re/ICS4U/assets/138655138/6074300c-76aa-4b5a-b39f-9eedd61e4e0f)
+2. Place the lowest element at the beginning of the unsorted array.
 
-2. Iterate through the array. If any value is smaller than the set minimum, assign that value as the new "minimum". 
-
-![image](https://github.com/dan-re/ICS4U/assets/138655138/02cb99b8-4f88-4232-bf79-face49b1416d)
-
-3. After each iteration, the "minimum" value is placed at the beginning of the unsorted list.
-
-![image](https://github.com/dan-re/ICS4U/assets/138655138/6f3dde08-2fd7-40a3-bdc6-5c4b9ca12f96)
-
-4. For each iteration, indexing starts from the first unsorted element. Repeat steps 1-3 until the array is completely sorted.
-
-![image](https://github.com/dan-re/ICS4U/assets/138655138/8679a7d0-ef1a-4db0-9ab0-28b5fa834ee1)
-
-![image](https://github.com/dan-re/ICS4U/assets/138655138/1aa530e1-0b03-41e1-94a3-274659a8afb6)
-
-![image](https://github.com/dan-re/ICS4U/assets/138655138/d372827e-9430-4cee-a8b2-490b14970852)
-
-![image](https://github.com/dan-re/ICS4U/assets/138655138/87370e4a-99b3-43f0-8b6e-15cf75a70379)
+3. Repeat until the array is completely sorted.
 
 ## Selection Sort Code in Java
 
