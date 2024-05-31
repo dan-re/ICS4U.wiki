@@ -1,7 +1,7 @@
 # Searching Algorithms
 
 ## Definition
-Searching is used for locating a “key” within a collection of data (an array, list, or other data representations). A search method returns the index or indices of where these keys are located.
+Searching is used for locating a “key” within a collection of data (an array, list, or other data collection representations). A search method returns the index/indices of where these keys are located.
 
 ## Different Types of Searching Algorithms
 Two common types of searching algorithms include linear search and binary search.
