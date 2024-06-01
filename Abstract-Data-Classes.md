@@ -7,7 +7,7 @@ Here is an example of an abstract class.
 
 Abstract class Bike {
 
-  abstract void run();  
+    abstract void run();  
 
 }
 
@@ -21,8 +21,8 @@ Class Honda4 extends Bike {
 
   public static void main(String args[]) {
 
-  Bike obj = new Honda4();
-  obj.run();
+    Bike obj = new Honda4();
+    obj.run();
 
   }
   
@@ -47,6 +47,7 @@ Example:
 Public class Bus {
 
   // Fields
+
   Private int numberOfWheels;
   Private int age;
   Private String color;
@@ -64,9 +65,11 @@ Example:
 public class Student{
 
   // Field
+
   String name;
 
   // Constructor
+
   Student (String n) {
 
     this.name = n;
@@ -74,6 +77,7 @@ public class Student{
   }
 
   // Getter method
+
   public String getName() {
 
     return this.name;
@@ -81,6 +85,7 @@ public class Student{
   }
 
   // Setter method
+
   public void setName(String newName) {
 
     this.name = newName;
