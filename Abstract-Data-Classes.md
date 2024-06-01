@@ -71,3 +71,18 @@ Example:
       }
     }
 
+## Other Method
+Multiple objects may interact with each other. To achieve this, a method is required to pass objects from other classes as parameters.
+
+Here is an example from a code snippet.
+
+    public void createSnow(Block a, Block b, Block c) {
+      a.description += " and snow";
+      b.description += " and snow";
+      c.description += " and snow";
+    }
+
+## Static Method
+Static method can be called by referencing a class, rather than by an instance of a class. It is mainly used as utility methods, like the swap method we see on our bubble sort, selection sort,… pages.
+
+Example:
