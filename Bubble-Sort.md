@@ -46,7 +46,7 @@ Bubble sort is a sorting algorithm that repeatedly compares two adjacent values 
 
       // Driver code
       public static void main(String args[]) {
-        int[] data = { 20, 12, 10, 15, 2 };
+        int[] data = {20, 12, 10, 15, 2};
         data = bubbleSort(data);
         System.out.println("Sorted Array in Ascending Order: ");
         System.out.println(Arrays.toString(data));
