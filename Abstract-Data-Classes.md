@@ -5,28 +5,20 @@ An abstract data class is used to define a new datatype which can be used in a p
 
 Here is an example of an abstract class.
 
-Abstract class Bike {
+    Abstract class Bike {
+      abstract void run();  
+    }
 
-    abstract void run();  
+    Class Honda4 extends Bike {
+      void run() {
+        System.out.println("running safely");
+      }
 
-}
-
-Class Honda4 extends Bike {
-
-  void run() {
-
-    System.out.println("running safely");
-
-  }
-
-  public static void main(String args[]) {
-
-    Bike obj = new Honda4();
-    obj.run();
-
-  }
-  
-}
+      public static void main(String args[]) {
+        Bike obj = new Honda4();
+        obj.run();
+      }
+    }
 
 Notice that the abstract class Bike and its method both have the keyword “abstract” before them. The abstract method is also redefined when being called in another class. 
 
@@ -44,15 +36,12 @@ A field contain data, either it is primitive or abstract. By encapsulation, fiel
 
 Example:
 
-Public class Bus {
-
-  // Fields
-
-  Private int numberOfWheels;
-  Private int age;
-  Private String color;
-
-}
+    Public class Bus {
+      // Fields
+      Private int numberOfWheels;
+      Private int age;
+      Private String color;
+    }
 
 ## Accessor and Mutator Methods
 Referred to as “getter” and “setter” methods, these methods provide access to the fields. The programmer may use these methods to see or change the value of the fields.
@@ -62,35 +51,23 @@ Referred to as “getter” and “setter” methods, these methods provide acce
 
 Example:
 
-public class Student{
+    public class Student{
+      // Field
+      String name;
 
-  // Field
+      // Constructor
+      Student (String n) {
+        this.name = n;
+      }
 
-  String name;
+      // Getter method
+      public String getName() {
+        return this.name;
+      }
 
-  // Constructor
-
-  Student (String n) {
-
-    this.name = n;
-
-  }
-
-  // Getter method
-
-  public String getName() {
-
-    return this.name;
-
-  }
-
-  // Setter method
-
-  public void setName(String newName) {
-
-    this.name = newName;
-
-  }
-
-}
+      // Setter method
+      public void setName(String newName) {
+        this.name = newName;
+      }
+    }
 
