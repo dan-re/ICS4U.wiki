@@ -89,7 +89,7 @@ Example:
 
     public class SwitchPos {
 
-      // The static method
+      // Static method
       private static void swap(int[] arr, int i, int j) {
         int temp = arr[i];
         arr[i] = arr[j];
