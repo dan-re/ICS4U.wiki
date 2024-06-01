@@ -15,52 +15,43 @@ Bubble sort is a sorting algorithm that repeatedly compares two adjacent values 
 
 ## Bubble Sort Code in Java
 
-// Bubble sort in Java
+    // Bubble sort in Java
 
-import java.util.Arrays;
+    import java.util.Arrays;
 
-public class BubbleSort {
+    public class BubbleSort {
 
-  // Utility method: used to switch the positions of two arrays
-
-  private static void swap(int[] arr, int i, int j) {
-
-    int temp = arr[i];
-    arr[i] = arr[j];
-    arr[j] = temp;
-
-  }
-
-  // Method for sorting an array by bubble sort
-
-  public static int[] bubbleSort(int[] arr) {
-
-    int n = arr.length;
-    int k = 0;
-    
-    while(k < n) {
-      for (int i = 0; i < n - 1; i++) {
-        if (arr[i] > arr[i + 1]) {
-          swap(arr, i, i + 1);
-        }
+      // Utility method: used to switch the positions of two arrays
+      private static void swap(int[] arr, int i, int j) {
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
       }
-      k++;
+
+      // Method for sorting an array by bubble sort
+      public static int[] bubbleSort(int[] arr) {
+        int n = arr.length;
+        int k = 0;
+    
+        while(k < n) {
+          for (int i = 0; i < n - 1; i++) {
+            if (arr[i] > arr[i + 1]) {
+              swap(arr, i, i + 1);
+            }
+          }
+          k++;
+        }
+        return arr;
+      }
+
+      // Driver code
+      public static void main(String args[]) {
+        int[] data = { 20, 12, 10, 15, 2 };
+        data = bubbleSort(data);
+        System.out.println("Sorted Array in Ascending Order: ");
+        System.out.println(Arrays.toString(data));
+      }
     }
-    return arr;
-  }
-
-  // Driver code
-
-  public static void main(String args[]) {
-
-    int[] data = { 20, 12, 10, 15, 2 };
-    data = bubbleSort(data);
-    System.out.println("Sorted Array in Ascending Order: ");
-    System.out.println(Arrays.toString(data));
-
-  }
-
-}
 
 ## Time Complexity of Bubble Sort
 * Worst case complexity: O(n2)
