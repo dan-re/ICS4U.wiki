@@ -87,8 +87,18 @@ Static method can be called by referencing a class, rather than by an instance o
 
 Example:
 
-    private static void swap(int[] arr, int i, int j) {
-      int temp = arr[i];
-      arr[i] = arr[j];
-      arr[j] = temp;
+    public class SwitchPos {
+
+      private static void swap(int[] arr, int i, int j) {
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
+      }
+    }
+
+    public class Main {
+      public static void main(String[] args) {
+        int[] data = new int[] {1, 2, 3};
+        SwitchPos.swap(data, 1, 2);
+      }
     }
