@@ -12,75 +12,66 @@ Repeatedly divide an array into smaller subarrays, then sort these subarrays, th
 
 ## Merge Sort Code in Java
 
-// Merge sort in Java
+    // Merge sort in Java
 
-import java.util.Arrays;
+    import java.util.Arrays;
 
-public class MergeSort {
+    public class MergeSort {
 
-  // Method for recursively dividing an array into smaller subarrays, as well as for sorting an array by merge sort
+      // Method for recursively dividing an array into smaller subarrays, as well as for sorting an array by merge sort
+      public static void mergeSort(int[] arr) {
+        int n = arr.length;
+        int mid = n / 2;
+        int[] l = new HockeyPlayer[mid];
+        int[] r = new HockeyPlayer[n - mid];
 
-  public static void mergeSort(int[] arr) {
+        if (n < 2) {
+          return;
+        }
 
-    int n = arr.length;
-    int mid = n / 2;
-    int[] l = new HockeyPlayer[mid];
-    int[] r = new HockeyPlayer[n - mid];
+        for (int i = 0; i < mid; i++) {
+          l[i] = arr[i];
+        }
 
-    if (n < 2) {
-      return;
-    }
+        for (int j = mid; j < n; j++) {
+          r[j - mid] = arr[j];
+        }
 
-    for (int i = 0; i < mid; i++) {
-      l[i] = arr[i];
-    }
+        mergeSort(l);
+        mergeSort(r);
+        merge(arr, l, r);
+      }
 
-    for (int j = mid; j < n; j++) {
-      r[j - mid] = arr[j];
-    }
+      private static void merge(int[] arr, int[] l, int[] r) {
+        int left = l.length;
+        int right = r.length;
+        int i = 0, j = 0, k = 0;
 
-    mergeSort(l);
-    mergeSort(r);
-    merge(arr, l, r);
+         while (i < left && j < right) {
+          if (l[i] <= r[j]) {
+            arr[k++] = l[i++];
+          } else {
+            arr[k++] = r[j++];
+          }
+        }
 
-  }
+        while (i < left) {
+          arr[k++] = l[i++];
+        }
 
-  private static void merge(int[] arr, int[] l, int[] r) {
+        while (j < right) {
+          arr[k++] = r[j++];
+        }
+      }
 
-    int left = l.length;
-    int right = r.length;
-    int i = 0, j = 0, k = 0;
-
-    while (i < left && j < right) {
-      if (l[i] <= r[j]) {
-        arr[k++] = l[i++];
-      } else {
-        arr[k++] = r[j++];
+      // Driver code
+      public static void main(String args[]) {
+        int[] data = {20, 12, 10, 15, 2};
+        data = mergeSort(data);
+        System.out.println("Sorted Array in Ascending Order: ");
+        System.out.println(Arrays.toString(data));
       }
     }
-
-    while (i < left) {
-      arr[k++] = l[i++];
-    }
-
-    while (j < right) {
-      arr[k++] = r[j++];
-    }
-
-  }
-
-  // Driver code
-
-  public static void main(String args[]) {
-
-    int[] data = { 20, 12, 10, 15, 2 };
-    data = mergeSort(data);
-    System.out.println("Sorted Array in Ascending Order: ");
-    System.out.println(Arrays.toString(data));
-
-  }
-
-}
 
 ## Time Complexity of Merge Sort
 * Worst case complexity: O(n * log(n))
