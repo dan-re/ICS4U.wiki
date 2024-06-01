@@ -12,51 +12,41 @@ Repeatedly find the lowest/highest elements (according to the desired order) and
 
 ## Selection Sort Code in Java
 
-// Selection sort in Java
+    // Selection sort in Java
 
-import java.util.Arrays;
+      import java.util.Arrays;
 
-public class SelectionSort {
+      public class SelectionSort {
 
-  // Utility method: used to switch the positions of two elements
-
-  private static void swap(int[] arr, int i, int j) {
-
-    int temp = arr[i];
-    arr[i] = arr[j];
-    arr[j] = temp;
-
-  }
-
-  // Method for sorting an array by selection sort
-
-  public static int[] selectionSort(int[] arr) {
-
-    for (int i = 0; i < arr.length; i++) {
-      int smallestNumber = i;
-      for (int j = i + 1; j < arr.length; j++) {
-        if (arr[smallestNumber] > arr[j]) {
-          smallestNumber = j;
-        }
+      // Utility method: used to switch the positions of two elements
+      private static void swap(int[] arr, int i, int j) {
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
       }
-      swap(arr, i, smallestNumber);
+
+      // Method for sorting an array by selection sort
+      public static int[] selectionSort(int[] arr) {
+        for (int i = 0; i < arr.length; i++) {
+          int smallestNumber = i;
+          for (int j = i + 1; j < arr.length; j++) {
+            if (arr[smallestNumber] > arr[j]) {
+              smallestNumber = j;
+            }
+          }
+          swap(arr, i, smallestNumber);
+        }
+        return arr;
+      }
+
+      // Driver code
+      public static void main(String args[]) {
+        int[] data = {20, 12, 10, 15, 2};
+        data = selectionSort(data);
+        System.out.println("Sorted Array in Ascending Order: ");
+        System.out.println(Arrays.toString(data));
+      }
     }
-    return arr;
-
-  }
-
-  // Driver code
-
-  public static void main(String args[]) {
-
-    int[] data = { 20, 12, 10, 15, 2 };
-    data = selectionSort(data);
-    System.out.println("Sorted Array in Ascending Order: ");
-    System.out.println(Arrays.toString(data));
-
-  }
-
-}
 
 ## Time Complexity of Selection Sort
 * Worst case complexity: O(n2)
