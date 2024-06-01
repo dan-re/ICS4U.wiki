@@ -86,3 +86,8 @@ Here is an example from a code snippet.
 Static method can be called by referencing a class, rather than by an instance of a class. It is mainly used as utility methods, like the swap method we see on our bubble sort, selection sort,… pages.
 
 Example:
+    private static void swap(int[] arr, int i, int j) {
+      int temp = arr[i];
+      arr[i] = arr[j];
+      arr[j] = temp;
+    }
