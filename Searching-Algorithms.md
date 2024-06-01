@@ -116,3 +116,11 @@ Public class BinarySearch {
     }
 
 }
+
+Time Complexity of Binary Search
+* Best Case: O(1) - When the key is the middle value of the original array.
+* Worst Case: Ω(log(n)) - When the key is found at the beginning or end of the original array.
+* Average Case: Θ(log(n)) - When the key is at a random position in the original array.
+
+Space Complexity of Binary Search
+* O(1) for iterative binary search (as shown in the code example above). This is because of the fixed number of variables used for the operation, no matter how big or small the array size is.
