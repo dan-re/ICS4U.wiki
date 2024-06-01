@@ -76,6 +76,7 @@ Multiple objects may interact with each other. To achieve this, a method is requ
 
 Here is an example from a code snippet.
 
+    // Passing another class’s instances as parameters.
     public void createSnow(Block a, Block b, Block c) {
       a.description += " and snow";
       b.description += " and snow";
