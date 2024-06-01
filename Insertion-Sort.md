@@ -13,49 +13,40 @@ Assume that the first element is already sorted, select the next element in the 
 
 ## Insertion Sort Code in Java
 
-// Insertion sort in Java
+    // Insertion sort in Java
 
-import java.util.Arrays;
+    import java.util.Arrays;
 
-public class InsertionSort {
+    public class InsertionSort {
 
-  // Utility method: used to switch the positions of two elements
-
-  private static void swap(int[] arr, int i, int j) {
-
-     int temp = arr[i];
-     arr[i] = arr[j];
-     arr[j] = temp;
-
-  }
-
-  // Method for sorting an array by insertion sort
-
-  public static void insertionSort(int[] arr) {
-
-    int i = 1;
-    while (i < arr.length) {
-      int j = i;
-      while (j > 0 && arr[j-1] > arr[j]) {
-        swap (arr, j, j - 1);
-        j--;
+      // Utility method: used to switch the positions of two elements
+      private static void swap(int[] arr, int i, int j) {
+         int temp = arr[i];
+         arr[i] = arr[j];
+         arr[j] = temp;
       }
-      i++;
+
+      // Method for sorting an array by insertion sort
+      public static void insertionSort(int[] arr) {
+        int i = 1;
+        while (i < arr.length) {
+          int j = i;
+          while (j > 0 && arr[j-1] > arr[j]) {
+            swap (arr, j, j - 1);
+            j--;
+          }
+          i++;
+        }
+      }
+
+      // Driver code
+      public static void main(String args[]) {
+         int[] data = { 20, 12, 10, 15, 2 };
+         data = insertionSort(data);
+         System.out.println("Sorted Array in Ascending Order: ");
+         System.out.println(Arrays.toString(data));
+      }
     }
-
-  }
-
-  // Driver code
-
-  public static void main(String args[]) {
-
-     int[] data = { 20, 12, 10, 15, 2 };
-     data = insertionSort(data);
-     System.out.println("Sorted Array in Ascending Order: ");
-     System.out.println(Arrays.toString(data));
-  }
-
-}
 
 ## Time Complexity of Insertion Sort
 * Worst case complexity: O(n2)
