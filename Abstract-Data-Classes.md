@@ -98,7 +98,7 @@ Example:
 
     public class Main {
       public static void main(String[] args) {
-        int[] data = new int[] {1, 2, 3};
-        SwitchPos.swap(data, 1, 2);
+        int[] data = {1, 2, 3};
+        SwitchPos.swap(data, 1, 2);  // The static method is called by referencing a class, not an instance or object.
       }
     }
