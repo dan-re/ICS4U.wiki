@@ -18,32 +18,31 @@ Linear Searching Steps
 
 Linear Search Code in Java
 
-// Linear search in Java 
+    // Linear search in Java 
 
-Public class LinearSearch {
+    Public class LinearSearch {
 
-    public static int search(int arr[], int key) {
+      public static int search(int arr[], int key) {
         for (int i = 0; i < arr.length; i++) {
             if (arr[i] == key)
                 return i;
         }
         return -1;
-    }
+      }
 
-    // Driver code
-    public static void main(String args[]) {
-        int arr[] = {2, 3, 4, 10, 40};
-        int key = 10;
+      // Driver code
+      public static void main(String args[]) {
+          int arr[] = {2, 3, 4, 10, 40};
+          int key = 10;
 
-        // Function call
-        int result = search(arr, key);
-        if (result == -1)
-            System.out.print(
-                "Element is not present in array.");
-        else
-            System.out.print("Element is present at index " + result + “.”);
+          // Function call
+          int result = search(arr, key);
+          if (result == -1)
+              System.out.print("Element is not present in array.");
+          else
+              System.out.print("Element is present at index " + result + “.”);
+      }
     }
-}
 
 Time Complexity of Linear Search
 * Best Case: O(1) - Occurs when the key is the first element.
@@ -68,54 +67,47 @@ Binary Searching Steps
 
 Binary Search Code in Java
 
-// Binary search in Java
+    // Binary search in Java
 
-Public class BinarySearch {
+    Public class BinarySearch {
   
-    // Returns index of key if it is present in arr.
-
-    Public int binarySearch(int arr[], int key) {
-
+      // Returns index of key if it is present in arr.
+      Public int binarySearch(int arr[], int key) {
         int low = 0, high = arr.length - 1;
         while (low <= high) {
-            int mid = arr.length / 2;
+          int mid = arr.length / 2;
 
-            // Check if key is present at mid
-            if (arr[mid] == key)
-                return mid;
+          // Check if key is present at mid
+          if (arr[mid] == key)
+            return mid;
 
-            // If key greater, ignore left half
-            if (arr[mid] < key)
-                low = mid + 1;
+          // If key greater, ignore left half
+          if (arr[mid] < key)
+            low = mid + 1;
 
-            // If key is smaller, ignore right half
-            else
-                high = mid - 1;
+          // If key is smaller, ignore right half
+          else
+            high = mid - 1;
         }
 
         // If we reach here, then element was
         // not present
         return -1;
+      }
 
-    }
-
-    // Driver code
-    Public static void main(String args[]) {
-
+      // Driver code
+      Public static void main(String args[]) {
         BinarySearch ob = new BinarySearch();
         int arr[] = {2, 3, 4, 10, 40};
         int n = arr.length;
         int key = 10;
         int result = ob.binarySearch(arr, key);
         if (result == -1)
-            System.out.println(
-                "Element is not present in array");
+          System.out.println("Element is not present in array");
         else
-            System.out.println("Element is present at index " + result + “.”);
-
+          System.out.println("Element is present at index " + result + “.”);
+      }
     }
-
-}
 
 Time Complexity of Binary Search
 * Best Case: O(1) - When the key is the middle value of the original array.
