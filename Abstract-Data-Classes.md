@@ -26,4 +26,66 @@ Class Honda4 extends Bike {
 
   }
   
-}  
+}
+
+Notice that the abstract class Bike and its method both have the keyword “abstract” before them. The abstract method is also redefined when being called in another class. 
+
+## Encapsulation
+Encapsulation is used to restrict access to fields and methods to only what the programmer allows. In Java, there are three levels of access as follow:
+
+* public - visible to the world
+* protected - visible within the class and its derived classes
+* private - visible within the class only
+
+If the access level is omitted, the field or variable is public by default.
+
+## Fields
+A field contain data, either it is primitive or abstract. By encapsulation, fields are always private and protected.
+
+Example:
+
+Public class Bus {
+
+  // Fields
+  Private int numberOfWheels;
+  Private int age;
+  Private String color;
+
+}
+
+## Accessor and Mutator Methods
+Referred to as “getter” and “setter” methods, these methods provide access to the fields. The programmer may use these methods to see or change the value of the fields.
+
+* Getter methods return a copy of the value in the desired fields.
+* Setter methods do not return anything, but update the fields with new parameters passed to them.
+
+Example:
+
+public class Student{
+
+  // Field
+  String name;
+
+  // Constructor
+  Student (String n) {
+
+    this.name = n;
+
+  }
+
+  // Getter method
+  public String getName() {
+
+    return this.name;
+
+  }
+
+  // Setter method
+  public void setName(String newName) {
+
+    this.name = newName;
+
+  }
+
+}
+
