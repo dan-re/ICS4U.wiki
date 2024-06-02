@@ -29,7 +29,7 @@ Example:
       Validator v;
 
       @Before public void setUp() {
-        this.v = new Validator(330);              // Set the tested value to be 330
+        this.v = new Validator(330);             // Set the tested value to be 330
       }
 
       @Test 
