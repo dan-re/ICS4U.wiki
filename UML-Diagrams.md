@@ -9,4 +9,15 @@ A class diagram shows the name of the class, what fields and methods are present
 
 https://media.geeksforgeeks.org/wp-content/uploads/20240118123645/Class-Notation.webp 
 
-## 
+## Associations
+An association shows the type of connection between two classes. There are four common ways to show how each classes interact with each other.
+
+* Association: Two classes are related in some way, often denoted by a simple line or a shaded triangle-shaped arrow.
+
+* Composition: One class is made up of another, each class can’t exist independently. This is denoted by a shaded diamond-shaped arrow, which points to the super class.
+
+* Aggregation: One class is made up of another, but each class can exist independently. This is denoted by a hollow diamond-shaped arrow, which points to the super class.
+
+* Generalization: When a subclass inherits all the fields and methods of its super class, generalization occurs. This is denoted by a hollow triangle-shaped arrow.
+
+Example:
