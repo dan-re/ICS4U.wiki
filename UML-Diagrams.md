@@ -21,3 +21,5 @@ An association shows the type of connection between two classes. There are four 
 * Generalization: When a subclass inherits all the fields and methods of its super class, generalization occurs. This is denoted by a hollow triangle-shaped arrow.
 
 Example:
+
+https://creately.com/static/assets/guides/class-diagram-relationships/uml-class-diagram-relationships.webp
