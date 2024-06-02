@@ -41,3 +41,7 @@ Example:
       public void divisibilityTest() {
         Assert.assertTrue(v.isDivisible(30));    // Check if the isDivisible() method actually works properly
       }
+    }
+
+## Assertions
+Assertions are statements that evaluate true or false based on the comparison between the output of the method that is being tested, and the expected result. Click [here](https://junit.org/junit4/javadoc/4.8/org/junit/Assert.html) to find many different types of assertions that can be made
