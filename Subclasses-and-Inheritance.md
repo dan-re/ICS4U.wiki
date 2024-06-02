@@ -40,6 +40,6 @@ Example:
     }
 
 ## Notice
-To create a subclass
+To create a subclass:
 * The “extends” keyword must accompany the subclass’s class definition
 * The “super” keyword must be used to call any methods from the super class. 
