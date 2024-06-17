@@ -22,4 +22,4 @@ An association shows the type of connection between two classes. There are four 
 
 Example:
 
-https://creately.com/static/assets/guides/class-diagram-relationships/uml-class-diagram-relationships.webp
+![image](https://github.com/dan-re/ICS4U/assets/138655138/c67a637b-ed1b-452b-94a2-b26f832f3382)
