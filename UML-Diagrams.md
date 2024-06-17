@@ -7,7 +7,7 @@ A UML diagram shows the structure of a program. It shows how each class interact
 ## Class Diagrams
 A class diagram shows the name of the class, what fields and methods are present in this class. Thus, it has three components like the example shown below.
 
-https://media.geeksforgeeks.org/wp-content/uploads/20240118123645/Class-Notation.webp 
+![image](https://github.com/dan-re/ICS4U/assets/138655138/28eb69ce-07ba-41f3-be14-40249b55848b)
 
 ## Associations
 An association shows the type of connection between two classes. There are four common ways to show how each classes interact with each other.
